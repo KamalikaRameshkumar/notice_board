@@ -1,0 +1,126 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+
+body{
+    background:#f5f7fb;
+}
+
+
+/* Top Navigation */
+
+.header{
+    background:linear-gradient(135deg,#0f172a,#2563eb);
+    color:white;
+    padding:25px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+
+.header h1{
+    font-size:32px;
+    font-weight:700;
+}
+
+
+.header a{
+    background:white;
+    color:#2563eb;
+    padding:12px 25px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+
+
+/* Notice Area */
+
+.container{
+
+    width:85%;
+    margin:40px auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+
+}
+
+
+
+/* Notice Card */
+
+.card{
+
+    background:white;
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+    transition:0.3s;
+
+}
+
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+
+
+.card h2{
+
+    color:#1e293b;
+    margin-bottom:15px;
+
+}
+
+
+
+.card p{
+
+    color:#64748b;
+    margin:10px 0;
+
+}
+
+
+
+/* Delete Button */
+
+.delete{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    background:#ef4444;
+
+    color:white;
+
+    padding:10px 20px;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
+
+
+.delete:hover{
+
+    background:#dc2626;
+
+}
